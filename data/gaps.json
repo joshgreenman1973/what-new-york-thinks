@@ -336,6 +336,42 @@
   "file": "weekly-2026-11-02.json"
  },
  {
+  "what": "Honan Strategy Group New York primary-voter poll, Oct. 29-Nov. 29, 2026, text to web, 530 likely Democratic primary voters (MOE +/-4.25) and 263 likely Republican primary voters (MOE +/-6.04): 2028 Senate primary Ocasio-Cortez 52%, Schumer 26%, undecided 22%; 2028 presidential preferences in both parties.",
+  "where_seen": "https://honanstrategy.com/blog/ny-post-aoc-would-crush-chuck-schumer-in-senate-primary-showdown-poll/ ; https://www.amny.com/news/schumer-senate-battle-poll-aoc-leading-2028-primary/",
+  "why_excluded": "Only news coverage, reposted on Honan's site. No memo, question wording or full results found; Honan's media library shows no file for it.",
+  "file": "weekly-2026-12-14.json"
+ },
+ {
+  "what": "Honan Strategy Group 'Empire State Barometer': 179 AI-moderated one-on-one interviews with New York voters about the governor's race, Oct. 25-26, 2026.",
+  "where_seen": "https://honanstrategy.com/wp-content/uploads/2026/11/HSG-NY-Governors-Race-AI-Interview-Briefing-11-2-26-1.pdf",
+  "why_excluded": "Qualitative interviews, not a poll; the briefing itself calls them directional.",
+  "file": "weekly-2026-12-14.json"
+ },
+ {
+  "what": "Siena New York Poll, Nov. 30-Dec. 4, 2026: Q12-Q14, favorability of Vladimir Putin (11-78%), Volodymyr Zelenskyy (42-29%) and Xi Jinping (10-55%).",
+  "where_seen": "https://sri.siena.edu/wp-content/uploads/2026/12/Siena-New-York-Poll-December-2026-Crosstabs.pdf",
+  "why_excluded": "Foreign leaders; the questions do not concern New York policy or politics. The poll's other 28 questions are recorded.",
+  "file": "weekly-2026-12-14.json"
+ },
+ {
+  "what": "Siena Thanksgiving survey (released Nov. 24, 2026).",
+  "where_seen": "https://sri.siena.edu/2026/11/24/3-in-4-nyers-will-host-or-attend-a-thanksgiving-celebration/",
+  "why_excluded": "About respondents' own holiday plans, not policy or politics.",
+  "file": "weekly-2026-12-14.json"
+ },
+ {
+  "what": "HarrisX and SKDK poll for Great Public Schools New York (GPSNY, a charter school advocacy group), Oct. 1-19, 2026, 4,478 registered voters including oversamples (MOE +/-1.5): 57% support and 18% oppose expanding public charter schools.",
+  "where_seen": "https://gpsny.org/latest-news/press-releases/gpsny-launch/",
+  "why_excluded": "Advocacy poll released without question wording, full results, toplines or crosstabs.",
+  "file": "weekly-2026-12-14.json"
+ },
+ {
+  "what": "Cornell ILR Empire State Poll, June 24-July 8, 2026, 2,629 adults (SSRS): two later partial releases. Childcare article, Dec. 2: 64.3% support more state investment in higher pay for home-based childcare workers. Minimum wage brief, reported Nov. 6: 60% statewide and 75% in New York City back at least $30 an hour.",
+  "where_seen": "https://www.ilr.cornell.edu/carow/empire-state-poll-reveals-financial-strain-childcare-costs-and-strong-support-higher-pay-childcare/i ; https://www.fingerlakes1.com/2026/11/06/poll-finds-support-for-30-minimum-wage-as-new-york-faces-january-freeze/",
+  "why_excluded": "Still no question wording or full results found. The childcare article gives neither and says a full brief is to come; Cornell's page for the minimum wage brief returned 'access denied', so those figures were seen only in news coverage.",
+  "file": "weekly-2026-12-14.json"
+ },
+ {
   "what": "Cornell University ILR School Center for Applied Research on Work (Empire State Poll; data collected by SSRS), fielded 2026-06-24 to 2026-07-08",
   "where_seen": "https://www.ilr.cornell.edu/carow/cornells-empire-state-poll-finds-new-yorkers-concerned-about-cost-living-and-new-york-state-economy/i",
   "why_excluded": "Only a news release has been published: no question wording, no toplines and no margin of error, and the most-important-issue list gives only the top four answers. Add it if Cornell publishes full results.",

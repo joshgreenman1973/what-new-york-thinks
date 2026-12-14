@@ -1,7 +1,7 @@
 {
- "polls": 19,
- "questions": 408,
- "city_columns": 340,
+ "polls": 20,
+ "questions": 436,
+ "city_columns": 368,
  "pollsters": [
   "Emerson",
   "Honan",
@@ -13,5 +13,5 @@
  "advocacy_polls": 6,
  "advocacy_questions": 116,
  "first_field": "2026-01-26",
- "last_field": "2026-10-25"
+ "last_field": "2026-12-04"
 }
